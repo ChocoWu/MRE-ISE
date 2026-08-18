@@ -1,3 +1,5 @@
+
+
 # MRE-ISE
 This is the official code for the ACL-23 paper [Information Screening whilst Exploiting! Multimodal Relation Extraction with Feature Denoising and Multimodal Topic Modeling](https://arxiv.org/pdf/2305.11719).
 
@@ -42,7 +44,7 @@ pip install -e .
 The MRE dataset that we used in our experiments comes from [MEGA](https://github.com/thecharm/Mega).
 
 
-### Scene Graph paring
+### Scene Graph parsing
 To obtain the parsed textual scene graph (TSG) and visual scene graph (VSG), we provide some tools in the directory of `TSG` and `VSG`. Please follow the steps provided in the `README.md`.
 
 
@@ -121,4 +123,4 @@ This code is referred from following projects:
 
 ### License
 
-The code is released under Apache License 2.0 for Noncommercial use only. 
+The code is released under Apache License 2.0 for Noncommercial use only.
